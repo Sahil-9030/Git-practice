@@ -1,2 +1,6 @@
 Hello Bro how r u
+<<<<<<< HEAD
 just trying to create the conflict
+=======
+create the conglict from the tejas branch
+>>>>>>> tejas
