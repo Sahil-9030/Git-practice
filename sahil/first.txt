@@ -1,3 +1,4 @@
-Hii, My name is sahil gupta and i am a backend development engineer in TCS.
+My name is Lavkesh prasad and i am a full Stack Java Developer in TCS.
 
-I have total 1 year of experience and i am continuously learning and improving myself
+In my role, I’ve been building and improving user interfaces using HTML, CSS, JavaScript, and Bootstrap, including modules like asset management, accessories, and consumables aligned with the company’s product design in my internship from Salesqueen Software Solutions .
+I’m now looking to grow into a Software Development Engineer role where I can contribute to real-world applications while continuing to build my skills in full-stack Java development.
